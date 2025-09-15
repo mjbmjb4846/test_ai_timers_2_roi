@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Logs and runtime files
+logs/
+logs/*
+*.log
+
+# Videos and output
+motion_videos/
+motion_videos/*
+
+# Zone configuration (user-saved)
+zones/
+zones/*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+
+# Python cache and toolchain
+.pytest_cache/
+pip-wheel-metadata/
+
+# PyCharm
+.idea/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Others
+*.pyc
